@@ -33,6 +33,7 @@ func SimilarAssetsHandler(w http.ResponseWriter, r *http.Request) {
 			amount, err = strconv.Atoi(amountStr)
 			if err != nil || amount > 25 || amount < 1 {
 				http.Error(w, "Amount must be an integer 0<x<=25", http.StatusBadRequest)
+				return
 			}
 		}
 
@@ -53,7 +54,6 @@ func SimilarAssetsHandler(w http.ResponseWriter, r *http.Request) {
 		}
 
 		w.Header().Set("Content-Type", "application/json")
-		w.WriteHeader(http.StatusCreated)
 		json.NewEncoder(w).Encode(response)
 
 	default:
@@ -82,7 +82,6 @@ func AssetHandler(w http.ResponseWriter, r *http.Request) {
 		}
 
 		w.Header().Set("Content-Type", "application/json")
-		w.WriteHeader(http.StatusCreated)
 		json.NewEncoder(w).Encode(asset)
 
 	default:
