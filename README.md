@@ -1,6 +1,6 @@
 # NFT similarity search
 
-A Go service that finds similar AlgoSeas NFTs using a k-d tree. Built for the AlgoSeas hackathon by [sausij](https://github.com/sausij) and [liam-michel](https://github.com/liam-michel).
+A Go service that finds similar AlgoSeas NFTs using a k-d tree. Built with a friend for the AlgoSeas hackathon.
 
 My work included the AlgoIndexer and marketplace ingestion, the HTTP API and the k-d tree search.
 
