@@ -1,4 +1,8 @@
-# AlgoSeas Hackathon
+# NFT similarity search
+
+A Go service that finds similar AlgoSeas NFTs using a k-d tree. Built for the AlgoSeas hackathon by [sausij](https://github.com/sausij) and [liam-michel](https://github.com/liam-michel).
+
+My work included the AlgoIndexer and marketplace ingestion, the HTTP API and the k-d tree search.
 
 This project indexes every single AlgoSeas pirate which has been minted & had its stats claimed, and then continuously polls for new assets / updates to the existing metadata via on-chain activity extracted from AlgoIndexer. The software also polls for the set of active listings via the Algoseas Marketplace API.
 
